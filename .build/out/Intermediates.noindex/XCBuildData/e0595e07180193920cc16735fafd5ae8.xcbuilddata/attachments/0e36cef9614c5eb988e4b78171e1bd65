@@ -1,0 +1,86 @@
+{
+  "" : {
+    "const-values" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Release/Luma-p.build/Objects-normal/arm64/Luma-primary.swiftconstvalues",
+    "dependencies" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Release/Luma-p.build/Objects-normal/arm64/Luma-primary.d",
+    "diagnostics" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Release/Luma-p.build/Objects-normal/arm64/Luma-primary.dia",
+    "emit-module-dependencies" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Release/Luma-p.build/Objects-normal/arm64/Luma-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Release/Luma-p.build/Objects-normal/arm64/Luma-primary-emit-module.dia",
+    "pch" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Release/Luma-p.build/Objects-normal/arm64/Luma-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Release/Luma-p.build/Objects-normal/arm64/Luma-primary.swiftdeps"
+  },
+  "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Release/Luma-p.build/DerivedSources/resource_bundle_accessor.swift" : {
+    "index-unit-output-path" : "/Luma.build/Release/Luma-p.build/Objects-normal/arm64/resource_bundle_accessor.o",
+    "llvm-bc" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Release/Luma-p.build/Objects-normal/arm64/resource_bundle_accessor.bc",
+    "object" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Release/Luma-p.build/Objects-normal/arm64/resource_bundle_accessor.o"
+  },
+  "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/LumaApp.swift" : {
+    "index-unit-output-path" : "/Luma.build/Release/Luma-p.build/Objects-normal/arm64/LumaApp.o",
+    "llvm-bc" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Release/Luma-p.build/Objects-normal/arm64/LumaApp.bc",
+    "object" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Release/Luma-p.build/Objects-normal/arm64/LumaApp.o"
+  },
+  "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Models/Playlist.swift" : {
+    "index-unit-output-path" : "/Luma.build/Release/Luma-p.build/Objects-normal/arm64/Playlist.o",
+    "llvm-bc" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Release/Luma-p.build/Objects-normal/arm64/Playlist.bc",
+    "object" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Release/Luma-p.build/Objects-normal/arm64/Playlist.o"
+  },
+  "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Models/Track.swift" : {
+    "index-unit-output-path" : "/Luma.build/Release/Luma-p.build/Objects-normal/arm64/Track.o",
+    "llvm-bc" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Release/Luma-p.build/Objects-normal/arm64/Track.bc",
+    "object" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Release/Luma-p.build/Objects-normal/arm64/Track.o"
+  },
+  "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Services/LibraryService.swift" : {
+    "index-unit-output-path" : "/Luma.build/Release/Luma-p.build/Objects-normal/arm64/LibraryService.o",
+    "llvm-bc" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Release/Luma-p.build/Objects-normal/arm64/LibraryService.bc",
+    "object" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Release/Luma-p.build/Objects-normal/arm64/LibraryService.o"
+  },
+  "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Services/MenuBarController.swift" : {
+    "index-unit-output-path" : "/Luma.build/Release/Luma-p.build/Objects-normal/arm64/MenuBarController.o",
+    "llvm-bc" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Release/Luma-p.build/Objects-normal/arm64/MenuBarController.bc",
+    "object" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Release/Luma-p.build/Objects-normal/arm64/MenuBarController.o"
+  },
+  "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Services/PlaybackService.swift" : {
+    "index-unit-output-path" : "/Luma.build/Release/Luma-p.build/Objects-normal/arm64/PlaybackService.o",
+    "llvm-bc" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Release/Luma-p.build/Objects-normal/arm64/PlaybackService.bc",
+    "object" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Release/Luma-p.build/Objects-normal/arm64/PlaybackService.o"
+  },
+  "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Services/PlaylistService.swift" : {
+    "index-unit-output-path" : "/Luma.build/Release/Luma-p.build/Objects-normal/arm64/PlaylistService.o",
+    "llvm-bc" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Release/Luma-p.build/Objects-normal/arm64/PlaylistService.bc",
+    "object" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Release/Luma-p.build/Objects-normal/arm64/PlaylistService.o"
+  },
+  "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Services/WindowPresentationController.swift" : {
+    "index-unit-output-path" : "/Luma.build/Release/Luma-p.build/Objects-normal/arm64/WindowPresentationController.o",
+    "llvm-bc" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Release/Luma-p.build/Objects-normal/arm64/WindowPresentationController.bc",
+    "object" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Release/Luma-p.build/Objects-normal/arm64/WindowPresentationController.o"
+  },
+  "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Theme/LumaTheme.swift" : {
+    "index-unit-output-path" : "/Luma.build/Release/Luma-p.build/Objects-normal/arm64/LumaTheme.o",
+    "llvm-bc" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Release/Luma-p.build/Objects-normal/arm64/LumaTheme.bc",
+    "object" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Release/Luma-p.build/Objects-normal/arm64/LumaTheme.o"
+  },
+  "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Views/AboutView.swift" : {
+    "index-unit-output-path" : "/Luma.build/Release/Luma-p.build/Objects-normal/arm64/AboutView.o",
+    "llvm-bc" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Release/Luma-p.build/Objects-normal/arm64/AboutView.bc",
+    "object" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Release/Luma-p.build/Objects-normal/arm64/AboutView.o"
+  },
+  "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Views/LibraryViews.swift" : {
+    "index-unit-output-path" : "/Luma.build/Release/Luma-p.build/Objects-normal/arm64/LibraryViews.o",
+    "llvm-bc" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Release/Luma-p.build/Objects-normal/arm64/LibraryViews.bc",
+    "object" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Release/Luma-p.build/Objects-normal/arm64/LibraryViews.o"
+  },
+  "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Views/PlayerAndQueueViews.swift" : {
+    "index-unit-output-path" : "/Luma.build/Release/Luma-p.build/Objects-normal/arm64/PlayerAndQueueViews.o",
+    "llvm-bc" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Release/Luma-p.build/Objects-normal/arm64/PlayerAndQueueViews.bc",
+    "object" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Release/Luma-p.build/Objects-normal/arm64/PlayerAndQueueViews.o"
+  },
+  "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Views/RootView.swift" : {
+    "index-unit-output-path" : "/Luma.build/Release/Luma-p.build/Objects-normal/arm64/RootView.o",
+    "llvm-bc" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Release/Luma-p.build/Objects-normal/arm64/RootView.bc",
+    "object" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Release/Luma-p.build/Objects-normal/arm64/RootView.o"
+  },
+  "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Views/SettingsView.swift" : {
+    "index-unit-output-path" : "/Luma.build/Release/Luma-p.build/Objects-normal/arm64/SettingsView.o",
+    "llvm-bc" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Release/Luma-p.build/Objects-normal/arm64/SettingsView.bc",
+    "object" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Release/Luma-p.build/Objects-normal/arm64/SettingsView.o"
+  }
+}

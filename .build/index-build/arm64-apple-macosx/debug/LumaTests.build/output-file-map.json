@@ -1,0 +1,23 @@
+{
+  "": {
+    "swift-dependencies": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/LumaTests.build/primary.swiftdeps"
+  },
+  "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Tests/LumaTests/PlaybackServiceTests.swift": {
+    "dependencies": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/LumaTests.build/PlaybackServiceTests.d",
+    "object": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/LumaTests.build/PlaybackServiceTests.swift.o",
+    "swiftmodule": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/LumaTests.build/PlaybackServiceTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/LumaTests.build/PlaybackServiceTests.swiftdeps",
+    "diagnostics": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/LumaTests.build/PlaybackServiceTests.dia"  },
+  "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Tests/LumaTests/PlaylistServiceTests.swift": {
+    "dependencies": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/LumaTests.build/PlaylistServiceTests.d",
+    "object": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/LumaTests.build/PlaylistServiceTests.swift.o",
+    "swiftmodule": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/LumaTests.build/PlaylistServiceTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/LumaTests.build/PlaylistServiceTests.swiftdeps",
+    "diagnostics": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/LumaTests.build/PlaylistServiceTests.dia"  },
+  "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Tests/LumaTests/TrackTests.swift": {
+    "dependencies": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/LumaTests.build/TrackTests.d",
+    "object": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/LumaTests.build/TrackTests.swift.o",
+    "swiftmodule": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/LumaTests.build/TrackTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/LumaTests.build/TrackTests.swiftdeps",
+    "diagnostics": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/LumaTests.build/TrackTests.dia"  }
+}

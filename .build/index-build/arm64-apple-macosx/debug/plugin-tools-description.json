@@ -1,0 +1,790 @@
+{
+  "builtTestProducts" : [
+    {
+      "binaryPath" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/LumaPackageTests.xctest/Contents/MacOS/LumaPackageTests",
+      "coverageBinaryPath" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/LumaPackageTests.xctest/Contents/MacOS/LumaPackageTests",
+      "packagePath" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player",
+      "productName" : "LumaPackageTests"
+    }
+  ],
+  "copyCommands" : {
+    "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma_Luma.bundle/Resources" : {
+      "inputs" : [
+        {
+          "kind" : "directory",
+          "name" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Resources"
+        }
+      ],
+      "outputs" : [
+        {
+          "kind" : "directory",
+          "name" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma_Luma.bundle/Resources"
+        }
+      ]
+    }
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.Luma-arm64-apple-macosx-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/sources",
+      "importPath" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/LumaApp.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Models/Playlist.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Models/Track.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Services/LibraryService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Services/MenuBarController.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Services/PlaybackService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Services/PlaylistService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Services/WindowPresentationController.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Theme/LumaTheme.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Views/AboutView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Views/LibraryViews.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Views/PlayerAndQueueViews.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Views/RootView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Views/SettingsView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/DerivedSources/resource_bundle_accessor.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "virtual",
+          "name" : "<Luma-arm64-apple-macosx-debug.module-resources>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/sources"
+        }
+      ],
+      "isLibrary" : false,
+      "moduleName" : "Luma",
+      "moduleOutputPath" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Modules/Luma.swiftmodule",
+      "objects" : [
+        "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/LumaApp.swift.o",
+        "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/Playlist.swift.o",
+        "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/Track.swift.o",
+        "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/LibraryService.swift.o",
+        "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/MenuBarController.swift.o",
+        "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/PlaybackService.swift.o",
+        "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/PlaylistService.swift.o",
+        "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/WindowPresentationController.swift.o",
+        "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/LumaTheme.swift.o",
+        "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/AboutView.swift.o",
+        "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/LibraryViews.swift.o",
+        "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/PlayerAndQueueViews.swift.o",
+        "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/RootView.swift.o",
+        "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/SettingsView.swift.o",
+        "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/resource_bundle_accessor.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx26.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-Onone",
+        "-enable-testing",
+        "-j8",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_AVAILABLE",
+        "-module-cache-path",
+        "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-Xfrontend",
+        "-entry-point-function-name",
+        "-Xfrontend",
+        "Luma_main",
+        "-swift-version",
+        "6",
+        "-Xfrontend",
+        "-experimental-lazy-typecheck",
+        "-Xfrontend",
+        "-experimental-skip-all-function-bodies",
+        "-Xfrontend",
+        "-experimental-allow-module-with-compiler-errors",
+        "-Xfrontend",
+        "-empty-abi-descriptor",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "luma_music_player"
+      ],
+      "outputFileMapPath" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Modules/Luma.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : true,
+      "sources" : [
+        "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/LumaApp.swift",
+        "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Models/Playlist.swift",
+        "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Models/Track.swift",
+        "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Services/LibraryService.swift",
+        "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Services/MenuBarController.swift",
+        "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Services/PlaybackService.swift",
+        "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Services/PlaylistService.swift",
+        "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Services/WindowPresentationController.swift",
+        "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Theme/LumaTheme.swift",
+        "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Views/AboutView.swift",
+        "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Views/LibraryViews.swift",
+        "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Views/PlayerAndQueueViews.swift",
+        "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Views/RootView.swift",
+        "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Views/SettingsView.swift",
+        "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/DerivedSources/resource_bundle_accessor.swift"
+      ],
+      "tempsPath" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.LumaPackageTests-arm64-apple-macosx-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/LumaPackageTests.build/sources",
+      "importPath" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/LumaPackageTests.derived/runner.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Modules/LumaTests.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/LumaPackageTests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "LumaPackageTests",
+      "moduleOutputPath" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Modules/LumaPackageTests.swiftmodule",
+      "objects" : [
+        "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/LumaPackageTests.build/runner.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx26.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-Onone",
+        "-enable-testing",
+        "-Xfrontend",
+        "-enable-cross-import-overlays",
+        "-j8",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/LumaPackageTests.build/include/LumaPackageTests-Swift.h",
+        "-Xfrontend",
+        "-experimental-lazy-typecheck",
+        "-Xfrontend",
+        "-experimental-skip-all-function-bodies",
+        "-Xfrontend",
+        "-experimental-allow-module-with-compiler-errors",
+        "-Xfrontend",
+        "-empty-abi-descriptor",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "luma_music_player"
+      ],
+      "outputFileMapPath" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/LumaPackageTests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Modules/LumaPackageTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : true,
+      "sources" : [
+        "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/LumaPackageTests.derived/runner.swift"
+      ],
+      "tempsPath" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/LumaPackageTests.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.LumaTests-arm64-apple-macosx-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/LumaTests.build/sources",
+      "importPath" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Tests/LumaTests/PlaybackServiceTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Tests/LumaTests/PlaylistServiceTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Tests/LumaTests/TrackTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Modules/Luma.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/LumaTests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "LumaTests",
+      "moduleOutputPath" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Modules/LumaTests.swiftmodule",
+      "objects" : [
+        "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/LumaTests.build/PlaybackServiceTests.swift.o",
+        "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/LumaTests.build/PlaylistServiceTests.swift.o",
+        "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/LumaTests.build/TrackTests.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx26.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-Onone",
+        "-enable-testing",
+        "-Xfrontend",
+        "-enable-cross-import-overlays",
+        "-j8",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-swift-version",
+        "6",
+        "-Xfrontend",
+        "-experimental-lazy-typecheck",
+        "-Xfrontend",
+        "-experimental-skip-all-function-bodies",
+        "-Xfrontend",
+        "-experimental-allow-module-with-compiler-errors",
+        "-Xfrontend",
+        "-empty-abi-descriptor",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "luma_music_player"
+      ],
+      "outputFileMapPath" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/LumaTests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Modules/LumaTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : true,
+      "sources" : [
+        "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Tests/LumaTests/PlaybackServiceTests.swift",
+        "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Tests/LumaTests/PlaylistServiceTests.swift",
+        "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Tests/LumaTests/TrackTests.swift"
+      ],
+      "tempsPath" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/LumaTests.build",
+      "wholeModuleOptimization" : false
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "Luma" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "Luma",
+      "-package-name",
+      "luma_music_player",
+      "-c",
+      "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/LumaApp.swift",
+      "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Models/Playlist.swift",
+      "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Models/Track.swift",
+      "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Services/LibraryService.swift",
+      "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Services/MenuBarController.swift",
+      "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Services/PlaybackService.swift",
+      "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Services/PlaylistService.swift",
+      "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Services/WindowPresentationController.swift",
+      "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Theme/LumaTheme.swift",
+      "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Views/AboutView.swift",
+      "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Views/LibraryViews.swift",
+      "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Views/PlayerAndQueueViews.swift",
+      "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Views/RootView.swift",
+      "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Views/SettingsView.swift",
+      "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/DerivedSources/resource_bundle_accessor.swift",
+      "-I",
+      "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx26.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-Onone",
+      "-enable-testing",
+      "-j8",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_AVAILABLE",
+      "-module-cache-path",
+      "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-Xfrontend",
+      "-entry-point-function-name",
+      "-Xfrontend",
+      "Luma_main",
+      "-swift-version",
+      "6",
+      "-Xfrontend",
+      "-experimental-lazy-typecheck",
+      "-Xfrontend",
+      "-experimental-skip-all-function-bodies",
+      "-Xfrontend",
+      "-experimental-allow-module-with-compiler-errors",
+      "-Xfrontend",
+      "-empty-abi-descriptor",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "luma_music_player",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
+    "LumaPackageTests" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "LumaPackageTests",
+      "-package-name",
+      "luma_music_player",
+      "-c",
+      "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/LumaPackageTests.derived/runner.swift",
+      "-I",
+      "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx26.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-Onone",
+      "-enable-testing",
+      "-Xfrontend",
+      "-enable-cross-import-overlays",
+      "-j8",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/LumaPackageTests.build/include/LumaPackageTests-Swift.h",
+      "-Xfrontend",
+      "-experimental-lazy-typecheck",
+      "-Xfrontend",
+      "-experimental-skip-all-function-bodies",
+      "-Xfrontend",
+      "-experimental-allow-module-with-compiler-errors",
+      "-Xfrontend",
+      "-empty-abi-descriptor",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "luma_music_player",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
+    "LumaTests" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "LumaTests",
+      "-package-name",
+      "luma_music_player",
+      "-c",
+      "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Tests/LumaTests/PlaybackServiceTests.swift",
+      "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Tests/LumaTests/PlaylistServiceTests.swift",
+      "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Tests/LumaTests/TrackTests.swift",
+      "-I",
+      "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx26.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-Onone",
+      "-enable-testing",
+      "-Xfrontend",
+      "-enable-cross-import-overlays",
+      "-j8",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-swift-version",
+      "6",
+      "-Xfrontend",
+      "-experimental-lazy-typecheck",
+      "-Xfrontend",
+      "-experimental-skip-all-function-bodies",
+      "-Xfrontend",
+      "-experimental-allow-module-with-compiler-errors",
+      "-Xfrontend",
+      "-empty-abi-descriptor",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "luma_music_player",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "Luma" : [
+
+    ],
+    "LumaPackageTests" : [
+      "LumaTests",
+      "Luma"
+    ],
+    "LumaTests" : [
+      "Luma"
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+
+  },
+  "traitConfiguration" : {
+    "default" : [
+      {
+
+      }
+    ]
+  },
+  "writeCommands" : {
+    "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/LumaApp.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Models/Playlist.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Models/Track.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Services/LibraryService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Services/MenuBarController.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Services/PlaybackService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Services/PlaylistService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Services/WindowPresentationController.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Theme/LumaTheme.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Views/AboutView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Views/LibraryViews.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Views/PlayerAndQueueViews.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Views/RootView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Views/SettingsView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/DerivedSources/resource_bundle_accessor.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/sources"
+    },
+    "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/LumaPackageTests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/LumaPackageTests.derived/runner.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/LumaPackageTests.build/sources"
+    },
+    "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/LumaTests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Tests/LumaTests/PlaybackServiceTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Tests/LumaTests/PlaylistServiceTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Tests/LumaTests/TrackTests.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/LumaTests.build/sources"
+    },
+    "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+    }
+  }
+}

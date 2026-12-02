@@ -1,0 +1,11 @@
+{
+  "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Release/Luma-p.build/DerivedSources/resource_bundle_accessor.swift" : {
+    "abi-baseline-json" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Release/Luma-p.build/Objects-normal/arm64/Luma.abi.json",
+    "const-values" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Release/Luma-p.build/Objects-normal/arm64/Luma-primary.swiftconstvalues",
+    "dependencies" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Release/Luma-p.build/Objects-normal/arm64/Luma-primary.d",
+    "diagnostics" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Release/Luma-p.build/Objects-normal/arm64/Luma-primary.dia",
+    "swiftdoc" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Release/Luma-p.build/Objects-normal/arm64/Luma.swiftdoc",
+    "swiftmodule" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Release/Luma-p.build/Objects-normal/arm64/Luma.swiftmodule",
+    "swiftsourceinfo" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Release/Luma-p.build/Objects-normal/arm64/Luma.swiftsourceinfo"
+  }
+}

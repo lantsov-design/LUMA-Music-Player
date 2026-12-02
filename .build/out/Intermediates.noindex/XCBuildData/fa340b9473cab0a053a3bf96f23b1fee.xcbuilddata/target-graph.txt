@@ -1,0 +1,7 @@
+Target dependency graph (3 targets)
+Target 'AllExcludingTests' in project 'Aggregate'
+➜ Explicit dependency on target 'Luma-product' in project 'Luma'
+➜ Explicit dependency on target 'Luma_Luma' in project 'Luma'
+Target 'Luma-product' in project 'Luma'
+➜ Explicit dependency on target 'Luma_Luma' in project 'Luma'
+Target 'Luma_Luma' in project 'Luma' (no dependencies)

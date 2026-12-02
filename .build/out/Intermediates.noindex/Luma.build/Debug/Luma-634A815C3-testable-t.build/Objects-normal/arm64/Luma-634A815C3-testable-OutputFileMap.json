@@ -1,0 +1,159 @@
+{
+  "" : {
+    "diagnostics" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/Luma-634A815C3-testable-primary.dia",
+    "emit-module-dependencies" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/Luma-634A815C3-testable-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/Luma-634A815C3-testable-primary-emit-module.dia",
+    "pch" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/Luma-634A815C3-testable-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/Luma-634A815C3-testable-primary.swiftdeps"
+  },
+  "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/DerivedSources/resource_bundle_accessor.swift" : {
+    "const-values" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/resource_bundle_accessor.swiftconstvalues",
+    "dependencies" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/resource_bundle_accessor.d",
+    "diagnostics" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/resource_bundle_accessor.dia",
+    "index-unit-output-path" : "/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/resource_bundle_accessor.o",
+    "llvm-bc" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/resource_bundle_accessor.bc",
+    "object" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/resource_bundle_accessor.o",
+    "swift-dependencies" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/resource_bundle_accessor.swiftdeps",
+    "swiftmodule" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/resource_bundle_accessor~partial.swiftmodule"
+  },
+  "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/LumaApp.swift" : {
+    "const-values" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/LumaApp.swiftconstvalues",
+    "dependencies" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/LumaApp.d",
+    "diagnostics" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/LumaApp.dia",
+    "index-unit-output-path" : "/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/LumaApp.o",
+    "llvm-bc" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/LumaApp.bc",
+    "object" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/LumaApp.o",
+    "swift-dependencies" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/LumaApp.swiftdeps",
+    "swiftmodule" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/LumaApp~partial.swiftmodule"
+  },
+  "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Models/Playlist.swift" : {
+    "const-values" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/Playlist.swiftconstvalues",
+    "dependencies" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/Playlist.d",
+    "diagnostics" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/Playlist.dia",
+    "index-unit-output-path" : "/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/Playlist.o",
+    "llvm-bc" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/Playlist.bc",
+    "object" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/Playlist.o",
+    "swift-dependencies" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/Playlist.swiftdeps",
+    "swiftmodule" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/Playlist~partial.swiftmodule"
+  },
+  "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Models/Track.swift" : {
+    "const-values" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/Track.swiftconstvalues",
+    "dependencies" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/Track.d",
+    "diagnostics" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/Track.dia",
+    "index-unit-output-path" : "/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/Track.o",
+    "llvm-bc" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/Track.bc",
+    "object" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/Track.o",
+    "swift-dependencies" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/Track.swiftdeps",
+    "swiftmodule" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/Track~partial.swiftmodule"
+  },
+  "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Services/LibraryService.swift" : {
+    "const-values" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/LibraryService.swiftconstvalues",
+    "dependencies" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/LibraryService.d",
+    "diagnostics" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/LibraryService.dia",
+    "index-unit-output-path" : "/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/LibraryService.o",
+    "llvm-bc" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/LibraryService.bc",
+    "object" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/LibraryService.o",
+    "swift-dependencies" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/LibraryService.swiftdeps",
+    "swiftmodule" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/LibraryService~partial.swiftmodule"
+  },
+  "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Services/MenuBarController.swift" : {
+    "const-values" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/MenuBarController.swiftconstvalues",
+    "dependencies" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/MenuBarController.d",
+    "diagnostics" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/MenuBarController.dia",
+    "index-unit-output-path" : "/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/MenuBarController.o",
+    "llvm-bc" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/MenuBarController.bc",
+    "object" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/MenuBarController.o",
+    "swift-dependencies" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/MenuBarController.swiftdeps",
+    "swiftmodule" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/MenuBarController~partial.swiftmodule"
+  },
+  "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Services/PlaybackService.swift" : {
+    "const-values" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/PlaybackService.swiftconstvalues",
+    "dependencies" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/PlaybackService.d",
+    "diagnostics" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/PlaybackService.dia",
+    "index-unit-output-path" : "/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/PlaybackService.o",
+    "llvm-bc" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/PlaybackService.bc",
+    "object" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/PlaybackService.o",
+    "swift-dependencies" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/PlaybackService.swiftdeps",
+    "swiftmodule" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/PlaybackService~partial.swiftmodule"
+  },
+  "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Services/PlaylistService.swift" : {
+    "const-values" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/PlaylistService.swiftconstvalues",
+    "dependencies" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/PlaylistService.d",
+    "diagnostics" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/PlaylistService.dia",
+    "index-unit-output-path" : "/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/PlaylistService.o",
+    "llvm-bc" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/PlaylistService.bc",
+    "object" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/PlaylistService.o",
+    "swift-dependencies" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/PlaylistService.swiftdeps",
+    "swiftmodule" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/PlaylistService~partial.swiftmodule"
+  },
+  "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Services/WindowPresentationController.swift" : {
+    "const-values" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/WindowPresentationController.swiftconstvalues",
+    "dependencies" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/WindowPresentationController.d",
+    "diagnostics" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/WindowPresentationController.dia",
+    "index-unit-output-path" : "/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/WindowPresentationController.o",
+    "llvm-bc" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/WindowPresentationController.bc",
+    "object" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/WindowPresentationController.o",
+    "swift-dependencies" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/WindowPresentationController.swiftdeps",
+    "swiftmodule" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/WindowPresentationController~partial.swiftmodule"
+  },
+  "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Theme/LumaTheme.swift" : {
+    "const-values" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/LumaTheme.swiftconstvalues",
+    "dependencies" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/LumaTheme.d",
+    "diagnostics" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/LumaTheme.dia",
+    "index-unit-output-path" : "/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/LumaTheme.o",
+    "llvm-bc" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/LumaTheme.bc",
+    "object" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/LumaTheme.o",
+    "swift-dependencies" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/LumaTheme.swiftdeps",
+    "swiftmodule" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/LumaTheme~partial.swiftmodule"
+  },
+  "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Views/AboutView.swift" : {
+    "const-values" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/AboutView.swiftconstvalues",
+    "dependencies" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/AboutView.d",
+    "diagnostics" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/AboutView.dia",
+    "index-unit-output-path" : "/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/AboutView.o",
+    "llvm-bc" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/AboutView.bc",
+    "object" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/AboutView.o",
+    "swift-dependencies" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/AboutView.swiftdeps",
+    "swiftmodule" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/AboutView~partial.swiftmodule"
+  },
+  "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Views/LibraryViews.swift" : {
+    "const-values" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/LibraryViews.swiftconstvalues",
+    "dependencies" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/LibraryViews.d",
+    "diagnostics" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/LibraryViews.dia",
+    "index-unit-output-path" : "/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/LibraryViews.o",
+    "llvm-bc" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/LibraryViews.bc",
+    "object" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/LibraryViews.o",
+    "swift-dependencies" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/LibraryViews.swiftdeps",
+    "swiftmodule" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/LibraryViews~partial.swiftmodule"
+  },
+  "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Views/PlayerAndQueueViews.swift" : {
+    "const-values" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/PlayerAndQueueViews.swiftconstvalues",
+    "dependencies" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/PlayerAndQueueViews.d",
+    "diagnostics" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/PlayerAndQueueViews.dia",
+    "index-unit-output-path" : "/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/PlayerAndQueueViews.o",
+    "llvm-bc" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/PlayerAndQueueViews.bc",
+    "object" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/PlayerAndQueueViews.o",
+    "swift-dependencies" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/PlayerAndQueueViews.swiftdeps",
+    "swiftmodule" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/PlayerAndQueueViews~partial.swiftmodule"
+  },
+  "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Views/RootView.swift" : {
+    "const-values" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/RootView.swiftconstvalues",
+    "dependencies" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/RootView.d",
+    "diagnostics" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/RootView.dia",
+    "index-unit-output-path" : "/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/RootView.o",
+    "llvm-bc" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/RootView.bc",
+    "object" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/RootView.o",
+    "swift-dependencies" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/RootView.swiftdeps",
+    "swiftmodule" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/RootView~partial.swiftmodule"
+  },
+  "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Views/SettingsView.swift" : {
+    "const-values" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/SettingsView.swiftconstvalues",
+    "dependencies" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/SettingsView.d",
+    "diagnostics" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/SettingsView.dia",
+    "index-unit-output-path" : "/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/SettingsView.o",
+    "llvm-bc" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/SettingsView.bc",
+    "object" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/SettingsView.o",
+    "swift-dependencies" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/SettingsView.swiftdeps",
+    "swiftmodule" : "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/out/Intermediates.noindex/Luma.build/Debug/Luma-634A815C3-testable-t.build/Objects-normal/arm64/SettingsView~partial.swiftmodule"
+  }
+}

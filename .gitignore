@@ -1,0 +1,17 @@
+# Настройки редактора
+.vscode/
+
+# Личные заметки
+Правки.txt
+
+# Собранное приложение
+Luma.app/
+
+# Swift Package Manager
+.swiftpm/
+
+# Xcode user state
+*.xcuserstate
+
+# macOS
+.DS_Store

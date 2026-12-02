@@ -1,0 +1,95 @@
+{
+  "": {
+    "swift-dependencies": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/primary.swiftdeps"
+  },
+  "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/LumaApp.swift": {
+    "dependencies": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/LumaApp.d",
+    "object": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/LumaApp.swift.o",
+    "swiftmodule": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/LumaApp~partial.swiftmodule",
+    "swift-dependencies": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/LumaApp.swiftdeps",
+    "diagnostics": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/LumaApp.dia"  },
+  "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Models/Playlist.swift": {
+    "dependencies": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/Playlist.d",
+    "object": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/Playlist.swift.o",
+    "swiftmodule": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/Playlist~partial.swiftmodule",
+    "swift-dependencies": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/Playlist.swiftdeps",
+    "diagnostics": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/Playlist.dia"  },
+  "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Models/Track.swift": {
+    "dependencies": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/Track.d",
+    "object": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/Track.swift.o",
+    "swiftmodule": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/Track~partial.swiftmodule",
+    "swift-dependencies": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/Track.swiftdeps",
+    "diagnostics": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/Track.dia"  },
+  "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Services/LibraryService.swift": {
+    "dependencies": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/LibraryService.d",
+    "object": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/LibraryService.swift.o",
+    "swiftmodule": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/LibraryService~partial.swiftmodule",
+    "swift-dependencies": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/LibraryService.swiftdeps",
+    "diagnostics": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/LibraryService.dia"  },
+  "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Services/MenuBarController.swift": {
+    "dependencies": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/MenuBarController.d",
+    "object": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/MenuBarController.swift.o",
+    "swiftmodule": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/MenuBarController~partial.swiftmodule",
+    "swift-dependencies": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/MenuBarController.swiftdeps",
+    "diagnostics": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/MenuBarController.dia"  },
+  "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Services/PlaybackService.swift": {
+    "dependencies": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/PlaybackService.d",
+    "object": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/PlaybackService.swift.o",
+    "swiftmodule": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/PlaybackService~partial.swiftmodule",
+    "swift-dependencies": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/PlaybackService.swiftdeps",
+    "diagnostics": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/PlaybackService.dia"  },
+  "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Services/PlaylistService.swift": {
+    "dependencies": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/PlaylistService.d",
+    "object": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/PlaylistService.swift.o",
+    "swiftmodule": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/PlaylistService~partial.swiftmodule",
+    "swift-dependencies": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/PlaylistService.swiftdeps",
+    "diagnostics": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/PlaylistService.dia"  },
+  "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Services/WindowPresentationController.swift": {
+    "dependencies": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/WindowPresentationController.d",
+    "object": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/WindowPresentationController.swift.o",
+    "swiftmodule": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/WindowPresentationController~partial.swiftmodule",
+    "swift-dependencies": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/WindowPresentationController.swiftdeps",
+    "diagnostics": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/WindowPresentationController.dia"  },
+  "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Theme/LumaTheme.swift": {
+    "dependencies": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/LumaTheme.d",
+    "object": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/LumaTheme.swift.o",
+    "swiftmodule": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/LumaTheme~partial.swiftmodule",
+    "swift-dependencies": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/LumaTheme.swiftdeps",
+    "diagnostics": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/LumaTheme.dia"  },
+  "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Views/AboutView.swift": {
+    "dependencies": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/AboutView.d",
+    "object": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/AboutView.swift.o",
+    "swiftmodule": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/AboutView~partial.swiftmodule",
+    "swift-dependencies": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/AboutView.swiftdeps",
+    "diagnostics": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/AboutView.dia"  },
+  "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Views/LibraryViews.swift": {
+    "dependencies": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/LibraryViews.d",
+    "object": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/LibraryViews.swift.o",
+    "swiftmodule": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/LibraryViews~partial.swiftmodule",
+    "swift-dependencies": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/LibraryViews.swiftdeps",
+    "diagnostics": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/LibraryViews.dia"  },
+  "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Views/PlayerAndQueueViews.swift": {
+    "dependencies": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/PlayerAndQueueViews.d",
+    "object": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/PlayerAndQueueViews.swift.o",
+    "swiftmodule": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/PlayerAndQueueViews~partial.swiftmodule",
+    "swift-dependencies": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/PlayerAndQueueViews.swiftdeps",
+    "diagnostics": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/PlayerAndQueueViews.dia"  },
+  "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Views/RootView.swift": {
+    "dependencies": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/RootView.d",
+    "object": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/RootView.swift.o",
+    "swiftmodule": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/RootView~partial.swiftmodule",
+    "swift-dependencies": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/RootView.swiftdeps",
+    "diagnostics": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/RootView.dia"  },
+  "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/Sources/Luma/Views/SettingsView.swift": {
+    "dependencies": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/SettingsView.d",
+    "object": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/SettingsView.swift.o",
+    "swiftmodule": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/SettingsView~partial.swiftmodule",
+    "swift-dependencies": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/SettingsView.swiftdeps",
+    "diagnostics": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/SettingsView.dia"  },
+  "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/DerivedSources/resource_bundle_accessor.swift": {
+    "dependencies": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/resource_bundle_accessor.d",
+    "object": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/resource_bundle_accessor.swift.o",
+    "swiftmodule": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/resource_bundle_accessor~partial.swiftmodule",
+    "swift-dependencies": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/resource_bundle_accessor.swiftdeps",
+    "diagnostics": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/Luma.build/resource_bundle_accessor.dia"  }
+}

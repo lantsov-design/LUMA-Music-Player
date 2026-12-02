@@ -1,0 +1,11 @@
+{
+  "": {
+    "swift-dependencies": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/LumaPackageTests.build/primary.swiftdeps"
+  },
+  "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/LumaPackageTests.derived/runner.swift": {
+    "dependencies": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/LumaPackageTests.build/runner.d",
+    "object": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/LumaPackageTests.build/runner.swift.o",
+    "swiftmodule": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/LumaPackageTests.build/runner~partial.swiftmodule",
+    "swift-dependencies": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/LumaPackageTests.build/runner.swiftdeps",
+    "diagnostics": "/Users/lantsov/Documents/IT/6.macOS/LUMA Music Player/.build/index-build/arm64-apple-macosx/debug/LumaPackageTests.build/runner.dia"  }
+}

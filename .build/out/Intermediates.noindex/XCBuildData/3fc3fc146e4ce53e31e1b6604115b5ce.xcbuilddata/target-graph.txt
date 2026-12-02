@@ -1,0 +1,14 @@
+Target dependency graph (5 targets)
+Target 'AllIncludingTests' in project 'Aggregate'
+➜ Explicit dependency on target 'LumaTests-product' in project 'Luma'
+➜ Dependency on target 'LumaTests-product' in project 'Luma' via transitive dependency through 'LumaTests-test-runner'
+➜ Explicit dependency on target 'Luma-product' in project 'Luma'
+➜ Explicit dependency on target 'Luma_Luma' in project 'Luma'
+Target 'LumaTests-product' in project 'Luma'
+➜ Explicit dependency on target 'Luma-product' in project 'Luma'
+➜ Explicit dependency on target 'Luma' in project 'Luma'
+Target 'Luma' in project 'Luma'
+➜ Explicit dependency on target 'Luma_Luma' in project 'Luma'
+Target 'Luma-product' in project 'Luma'
+➜ Explicit dependency on target 'Luma_Luma' in project 'Luma'
+Target 'Luma_Luma' in project 'Luma' (no dependencies)
